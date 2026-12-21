@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.nexus.toplyrics'
+ compileSdk 34
+ defaultConfig {
+  applicationId 'com.nexus.toplyrics'
+  minSdk 23
+  targetSdk 28
+  versionCode 2
+  versionName '1.1.0'
+ }
+}
